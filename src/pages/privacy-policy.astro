@@ -47,7 +47,7 @@ const privacyEmail = EMAILS.privacy;
   title="Privacy Policy"
   description="How Handsful collects, uses, and protects your family's data."
   placeholder={false}
-  lastUpdated="November 7, 2026"
+  lastUpdated="November 29, 2026"
 >
   <p>
     This Privacy Notice for MESQUITE &amp; THORN DIGITAL, LLC (doing business as Handsful)
@@ -556,11 +556,13 @@ const privacyEmail = EMAILS.privacy;
   </p>
   <p>
     We retain personal information, including care activity data, for as long as your account is
-    active. When you delete your account, we work to remove your data from our systems and our
-    service providers' systems within 30 days, as described in
-    <a href="#review-update-delete">Section 19</a>, except where retention is required for legal,
-    tax, or fraud-prevention purposes, or where data exists in backup archives, in which case we
-    isolate it from further processing until deletion is possible. Analytics events are kept for
+    active. When you delete your account, your profile and your access are removed, and we work to
+    remove any remaining copies of your account data from our systems within 30 days, as described
+    in <a href="#review-update-delete">Section 19</a>, except where retention is required for
+    legal, tax, or fraud-prevention purposes, or where data exists in backup archives, in which
+    case we isolate it from further processing until deletion is possible. The deleted account's
+    user ID and deletion time are kept for about 8 days and then removed automatically. Analytics
+    events are kept for
     2 months regardless of account status.
     Insights summaries are an exception with a shorter life: they are automatically deleted 8
     weeks after they are generated, as described in <a href="#insights">Section 3</a>.
@@ -748,16 +750,14 @@ const privacyEmail = EMAILS.privacy;
     <em>
       In Short: If you invite other caregivers to your account, they will be able to view and add
       to your child's care data. If a caregiver's access is later removed, the entries they
-      logged remain in your child's record, but you can choose to anonymize the label showing who
-      logged them.
+      logged remain in your child's record.
     </em>
   </p>
   <p>
     Handsful allows you to share access to your child's tracking data with caregivers you invite
-    — up to five caregivers per family, included with your subscription. Once invited and
-    accepted, a caregiver
-    can view and log entries for your child, including sensitive consumer health data, subject to
-    the permissions you grant. You are responsible for deciding who to invite.
+    — up to five caregivers per family, included with your subscription. Once a caregiver accepts
+    your invitation, they can view and log entries for your child, including sensitive consumer
+    health data. You are responsible for deciding who to invite.
   </p>
   <p>When a caregiver's access is removed:</p>
   <ul>
@@ -766,29 +766,16 @@ const privacyEmail = EMAILS.privacy;
       caregiver's past entries, since they form part of your child's ongoing care history.
     </li>
     <li>
-      By default, entries stay attributed to the caregiver who logged them. You may choose to
-      anonymize the visible label (for example, showing "Caregiver 2" instead of a name) without
-      deleting the underlying entries.
-    </li>
-    <li>
-      We retain an internal record of the true attribution (which caregiver logged which entry)
-      for up to 12 months after a caregiver's access is removed, restricted to internal use for
-      security, dispute resolution, and legal compliance purposes. This internal record is not
-      visible to you, other caregivers, or the removed caregiver through the app.
-    </li>
-    <li>
-      A removed caregiver may request deletion of their personal information, including this
-      internal attribution record, as described in
+      A removed caregiver may request deletion of their personal information, as described in
       <a href="#privacy-rights">Section 11</a> (or
       <a href="#washington-my-health-my-data">Section 14</a> for Washington residents, or
-      <a href="#gdpr">Section 15</a> for EU/EEA and UK residents). Deletion of the internal
-      attribution record does not delete the underlying care entries themselves, which remain
-      part of your child's record.
+      <a href="#gdpr">Section 15</a> for EU/EEA and UK residents). This does not delete the care
+      entries they logged, which remain part of your child's record.
     </li>
   </ul>
   <p>
-    To revoke a caregiver's access, use the caregiver settings in the app, or contact us
-    at <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a>.
+    To remove a caregiver's access, the family owner can email us at
+    <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a> and we will remove it.
   </p>
 
   <h2 id="updates">17. Do we make updates to this notice?</h2>
@@ -818,12 +805,19 @@ const privacyEmail = EMAILS.privacy;
     <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a>.
   </p>
   <p>
-    When you delete your account, we work to remove your account data from our systems and our
-    service providers' systems within 30 days, except where a retention exception described in
-    <a href="#how-long-do-we-keep-your-information">Section 8</a> applies. If you would like
-    confirmation that your data has been deleted, or you believe some of it remains, email us at
-    <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a>. Once we verify your request, we will
-    complete the deletion within 30 days of receiving it.
+    You can delete your account in the app, under Settings. Deleting your account removes your
+    profile and your access to your family. If you are the only caregiver in your family, we also
+    delete the family and your babies' records. If other caregivers remain, the family and its
+    entries stay with them, including entries you logged, which may still show the name you used.
+    We keep your deleted account's user ID and the time of deletion for about 8 days so a leftover
+    copy of the app can't recreate your profile, and then it is removed automatically. We work to
+    remove any remaining copies of your account data from our systems within 30 days, except where
+    a retention exception described in
+    <a href="#how-long-do-we-keep-your-information">Section 8</a> applies. We don't yet delete your
+    subscription record with our subscription provider automatically. If you would like us to do
+    that, or you would like confirmation that your data has been deleted, or you believe some of it
+    remains, email us at <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a>. Once we verify
+    your request, we will complete the deletion within 30 days of receiving it.
   </p>
   <p>
     Analytics events are the exception. They are tied to a random app-instance ID rather than to
