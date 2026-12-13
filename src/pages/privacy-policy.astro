@@ -47,7 +47,7 @@ const privacyEmail = EMAILS.privacy;
   title="Privacy Policy"
   description="How Handsful collects, uses, and protects your family's data."
   placeholder={false}
-  lastUpdated="November 29, 2026"
+  lastUpdated="December 13, 2026"
 >
   <p>
     This Privacy Notice for MESQUITE &amp; THORN DIGITAL, LLC (doing business as Handsful)
@@ -224,8 +224,9 @@ const privacyEmail = EMAILS.privacy;
   <h3 id="app-analytics">App analytics (Google Analytics for Firebase)</h3>
   <p class="in-short">
     <em>
-      In Short: The app uses Google Analytics for Firebase to measure basic usage. No baby, log,
-      or health data is sent to it.
+      In Short: The app uses Google Analytics for Firebase to measure basic usage, including your
+      approximate location (down to the city), estimated from your IP address, not GPS. No baby,
+      log, or health data is sent to it.
     </em>
   </p>
   <p>
@@ -237,7 +238,10 @@ const privacyEmail = EMAILS.privacy;
     <li>device model</li>
     <li>operating system version and app version</li>
     <li>device language</li>
-    <li>approximate country, based on your IP address</li>
+    <li>
+      approximate location (country, region, and city), estimated by Google from your IP address.
+      The app does not use GPS and does not ask for your device's location.
+    </li>
     <li>sessions and the first time the app is opened</li>
     <li>in-app purchase events</li>
     <li>screen views</li>
@@ -260,7 +264,9 @@ const privacyEmail = EMAILS.privacy;
     account.
   </p>
   <p>
-    We added this section on November 4, 2026 to describe analytics the app already used.
+    We added this section on November 4, 2026 to describe analytics the app already used. On
+    December 13, 2026, we updated it to say that analytics estimates your city, not only your
+    country.
   </p>
 
   <h3>Information automatically collected</h3>
@@ -347,9 +353,11 @@ const privacyEmail = EMAILS.privacy;
     the summary, and the summary is stored in your family's account.
   </p>
   <p>
-    <strong>What is sent to Anthropic.</strong> Feeding, sleep, diaper change, growth, sickness
-    (including temperature), medication, and vaccine entries, and free-text notes, for the child
-    or children being summarized.
+    <strong>What is sent to Anthropic.</strong> For the child being summarized: their name (or
+    nickname, if you set one), their age, and the birth weight, length, and head circumference
+    from their profile; feeding entries, including the solid foods you name and any reactions you
+    record; sleep, diaper change, and growth entries; sickness (including temperature),
+    medication, and vaccine entries; and free-text notes.
   </p>
   <p>
     <strong>What is never sent to Anthropic.</strong> Visit notes — the log type for recording
@@ -369,9 +377,11 @@ const privacyEmail = EMAILS.privacy;
     even when the family setting is on.
   </p>
   <p>
-    <strong>Withdrawing consent.</strong> You can turn Insights off for your family, and each
-    caregiver can withdraw their individual consent, at any time in the app's settings.
-    Withdrawal stops all future sending of that data to Anthropic.
+    <strong>Withdrawing consent.</strong> The family owner can turn Insights off for the whole
+    family at any time in the app's settings. To withdraw only your own consent, email us at
+    <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a> and we will withdraw it for you. Either
+    way, withdrawal stops all future sending of that data to Anthropic. Summaries already made stay
+    until they are deleted automatically, within 8 weeks.
   </p>
   <p>
     <strong>Retention.</strong> Insights summaries are automatically deleted 8 weeks after they
@@ -494,7 +504,8 @@ const privacyEmail = EMAILS.privacy;
         <tr>
           <td>AI-generated summaries ("Insights")</td>
           <td>
-            Anthropic, PBC (Claude API). Receives care activity data, including health entries,
+            Anthropic, PBC (Claude API). Receives your child's name, age, and birth measurements
+            and care activity data, including health entries,
             only when Insights is enabled, and translates summaries, as described in
             <a href="#insights">Section 3</a>
           </td>
@@ -643,6 +654,14 @@ const privacyEmail = EMAILS.privacy;
           <td>F. Internet/network activity</td>
           <td>
             Website browsing and interaction data, and app usage data (sessions, screen views)
+          </td>
+          <td>YES</td>
+        </tr>
+        <tr>
+          <td>G. Geolocation data</td>
+          <td>
+            Approximate location (country, region, and city) estimated from your IP address by app
+            analytics. Not precise location.
           </td>
           <td>YES</td>
         </tr>
