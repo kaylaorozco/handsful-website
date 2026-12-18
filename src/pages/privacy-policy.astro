@@ -47,7 +47,7 @@ const privacyEmail = EMAILS.privacy;
   title="Privacy Policy"
   description="How Handsful collects, uses, and protects your family's data."
   placeholder={false}
-  lastUpdated="December 13, 2026"
+  lastUpdated="December 18, 2026"
 >
   <p>
     This Privacy Notice for MESQUITE &amp; THORN DIGITAL, LLC (doing business as Handsful)
@@ -356,13 +356,21 @@ const privacyEmail = EMAILS.privacy;
     <strong>What is sent to Anthropic.</strong> For the child being summarized: their name (or
     nickname, if you set one), their age, and the birth weight, length, and head circumference
     from their profile; feeding entries, including the solid foods you name and any reactions you
-    record; sleep, diaper change, and growth entries; sickness (including temperature),
-    medication, and vaccine entries; and free-text notes.
+    record; sleep, diaper change, and growth entries; free-text notes; and health entries:
+    sickness (including temperature), medications and doses, and vaccines. Anything you type, such
+    as a note or a medication or vaccine name, is sent as written. Health entries are sent only for
+    caregivers who have accepted the current version of the Insights consent.
   </p>
   <p>
     <strong>What is never sent to Anthropic.</strong> Visit notes — the log type for recording
     what happened at a pediatrician or other appointment — are never sent to Anthropic,
     regardless of your Insights settings. Pumping entries are also never included in summaries.
+    Your name, your email address, and your family's name are not sent, and neither are your
+    child's due date or time of birth.
+  </p>
+  <p>
+    <strong>Where it is processed.</strong> Anthropic processes this data in the United States and
+    other countries.
   </p>
   <p>
     <strong>Translation.</strong> Summaries can be translated between English and Spanish. To
@@ -370,18 +378,20 @@ const privacyEmail = EMAILS.privacy;
     The translated text is stored with the summary and is deleted with it after 8 weeks.
   </p>
   <p>
-    <strong>Consent — two layers, both required.</strong> Insights is off by default. It runs
-    only if (1) your family has turned on the Insights setting, and (2) the individual caregiver
-    has given their own consent. Everything logged by a caregiver who has not individually
-    consented — care entries and notes alike — is excluded from the data we send to Anthropic,
-    even when the family setting is on.
+    <strong>Consent: two layers, both required.</strong> Insights is off by default. It runs only
+    if (1) your family has turned on the Insights setting, and (2) the individual caregiver has
+    given their own consent. When what Insights sends changes, we update the consent and ask each
+    caregiver again. A caregiver's health entries are sent only once they have accepted the current
+    version. Everything logged by a caregiver who has not consented is excluded, even when the
+    family setting is on.
   </p>
   <p>
-    <strong>Withdrawing consent.</strong> The family owner can turn Insights off for the whole
-    family at any time in the app's settings. To withdraw only your own consent, email us at
-    <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a> and we will withdraw it for you. Either
-    way, withdrawal stops all future sending of that data to Anthropic. Summaries already made stay
-    until they are deleted automatically, within 8 weeks.
+    <strong>Withdrawing consent.</strong> Only the family owner can turn Insights on or off for
+    the whole family. Any caregiver can withdraw their own consent at any time in Settings, under
+    "Include my logs in AI Insights". On older versions of the app, email us at
+    <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a> and we will withdraw it for you.
+    Withdrawal stops all future sending of that caregiver's data to Anthropic. Summaries already
+    made stay until they are deleted automatically, within 8 weeks.
   </p>
   <p>
     <strong>Retention.</strong> Insights summaries are automatically deleted 8 weeks after they
@@ -398,13 +408,18 @@ const privacyEmail = EMAILS.privacy;
     <strong>Anthropic's use of this data.</strong> Anthropic processes this data only to provide
     the summarization service to us and is contractually restricted from using it for any other
     purpose. Anthropic retains this data only temporarily — inputs and outputs are automatically
-    deleted from Anthropic's systems within 30 days, except where content is flagged by
-    Anthropic's automated safety systems or retention is required by law. Anthropic does not use
-    this data to train its AI models.
+    deleted from Anthropic's systems within 30 days, except content flagged by Anthropic's
+    automated safety systems, which may be kept for up to 2 years, or where retention is required
+    by law. Anthropic does not use this data to train its AI models.
   </p>
   <p>
     As with all sensitive consumer health data, we do not sell data sent to or generated by
     Insights, and we do not use it for advertising.
+  </p>
+  <p>
+    On December 18, 2026, we updated this section to describe in more detail the health entries
+    Insights can include, where Anthropic processes the data, how a caregiver withdraws their own
+    consent in the app, and that Anthropic may keep flagged content for up to 2 years.
   </p>
 
   <h2 id="how-do-we-process-your-information">4. How do we process your information?</h2>
@@ -752,8 +767,9 @@ const privacyEmail = EMAILS.privacy;
   </ul>
   <h3>International Data Transfers</h3>
   <p>
-    We and our service providers (including Google, Kit, and — if you enable Insights —
-    Anthropic) are based in the United States. Where
+    We and our service providers (including Google, Kit, and, if you enable Insights, Anthropic)
+    are based in the United States (Anthropic processes Insights data in the United States and
+    other countries). Where
     we transfer personal data from the European Economic Area, United Kingdom, or Switzerland to
     the United States, we rely on appropriate safeguards, including Standard Contractual Clauses.
   </p>
